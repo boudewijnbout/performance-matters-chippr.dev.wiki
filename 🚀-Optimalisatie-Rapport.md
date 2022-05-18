@@ -1,8 +1,8 @@
-## 🙋🏼‍♂️ Introductie
+# 🙋🏼‍♂️ Introductie
 
 Dit document omvat een rapport van alle optimalisaties en hierbij bijbehorende aanpassingen van de Chippr.dev website. Dit rapport gaat over optimalisaties van zowel de client-side als de server-side. Er worden eerst beelden getoond waarop de applicatie nog niet geoptimaliseerd is, vervolgens worden er beelden getoond waarop de optimalisaties wel zichtbaar zijn. De optimalisaties zijn bij zowel de client-side en server-side met bepaalde technieken uitgevoerd en worden ook beschreven bij de optimalisatie resultaten.
 
-## 🖥 Serverside Performance Optimalisatie
+# 🖥 Serverside Performance Optimalisatie
 
 Ik ben begonnen met het optimaliseren van de server-side van de Chippr.dev website. Hierbij heb ik gebruik gemaakt van een aantal principes, namelijk: `Minifying`, `Caching` en `Compressie`.
 
@@ -50,5 +50,42 @@ Ik heb op alle requests een cache tijd van één dag gezet. Ik heb voor één da
 Ik heb voor de compressie van mijn project gebruik gemaakt van de express compression package. Ik heb voor deze package gekozen, omdat deze eenvoudig te gebruiken was en een naadloze integratie heeft met ExpressJS.
 
 <hr>
+
+### 🚀 Serverside resultaat
+
+<img width="800" src="https://github.com/boudewijnbout/performance-matters-serverside-optimization/blob/main/public/images/Schermafbeelding%202022-05-04%20om%2013.28.31.png" />
+
+Zoals op bovenstaande foto te zien is, hebben de door mij genomen stappen enorm geholpen in het optimalizeren van de website. Het aantal resources is zelfs  2 keer zo klein geworden.
+
+- Grootte bestanden in totaal: `246kb`.
+- Afgerond in: `147ms`.
+
+
+# 👨‍👩‍👦 Clientside Performance Optimalisatie
+
+Nadat ik de serverside van de applicatie had geoptimaliseerd ben ik begonnen met het optimaliseren van de clientside van de applicatie. Hierbij ben ik begonnen met het optimaliseren van bijna alle gebruikte images op zowel de overzicht's als de detailpagina. Na de afbeeldingen ben ik aan de slag gegaan met de `CriticalCSS`.
+
+<hr>
+
+### ✋ Pre optimization
+
+<img width="800" src="https://github.com/boudewijnbout/performance-matters-serverside-optimization/blob/main/public/images/Schermafbeelding%202022-05-04%20om%2013.28.31.png" />
+
+In bovenstaande foto is te zien hoeveel bestanden er in totaal worden ingeladen bij het laden van de pagina, en hoe groot deze zijn qua bytes.
+- Grootte in totaal: `246kb`
+- Afgerond in: `147ms`
+
+<hr>
+
+## 🤘🏼 Client Side Optimalisaties
+
+### 🏞 Afbeeldingen
+
+Afbeeldingen waarin in de Chippr.dev een grote last in het laden van de pagina, vooral bij langzamere verbindingen was dit te merken. Dit kwam voornamelijk, omdat foto's allemaal png's over jpg's waren en een onnodig grote resolutie hadden. Ik heb dit opgelost door het volgende patroon in mijn HTML te gebruiken:
+
+```html
+ 
+
+```
 
 
