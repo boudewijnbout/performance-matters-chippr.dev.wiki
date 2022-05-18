@@ -84,8 +84,46 @@ In bovenstaande foto is te zien hoeveel bestanden er in totaal worden ingeladen 
 Afbeeldingen waarin in de Chippr.dev een grote last in het laden van de pagina, vooral bij langzamere verbindingen was dit te merken. Dit kwam voornamelijk, omdat foto's allemaal png's over jpg's waren en een onnodig grote resolutie hadden. Ik heb dit opgelost door het volgende patroon in mijn HTML te gebruiken:
 
 ```html
- 
+<picture>
 
+  <!-- Avif -->
+  <source
+    sizes="(max-width: 1024px) 100vw, 1024px"
+    srcset="
+      images/team-1-1024.avif 1024w,
+      images/team-1-975.avif   975w,
+      images/team-1-766.avif   766w,
+      images/team-1-533.avif   533w
+    "
+    type="image/avif"
+  />
+
+  <!-- WebP -->
+  <source
+    sizes="(max-width: 1024px) 100vw, 1024px"
+    srcset="
+      images/team-1-1024.webp 1024w,
+      images/team-1-975.webp   975w,
+      images/team-1-766.webp   766w,
+      images/team-1-533.webp   533w
+    "
+    type="image/webp"
+  />
+
+  <!-- JPG -->
+  <source
+    sizes="(max-width: 1024px) 100vw, 1024px"
+    srcset="
+      images/team-1-1024.jpg 1024w,
+      images/team-1-975.jpg   975w,
+      images/team-1-766.jpg   766w,
+      images/team-1-533.jpg   533w
+    "
+    type="image/jpeg"
+  />
+
+  <img src="images/team-1.jpeg" alt="Photo" />
+</picture>
 ```
 
 
