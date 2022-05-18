@@ -1,0 +1,3 @@
+## Introductie
+
+Ik heb voor dit project niet de mogelijkheid gezien om gebruik te maken van schetsen de de daarbijbehorende schetstechnieken. Dit komt, omdat de afgelopen sprint voornamelijk was gericht op performance en leren omgaan met NodeJS. Ik heb mij deze sprint dan ook voornamelijk gefocust op het optimaliseren van de Chippr.dev website en het netjes programmeren in NodeJS. Ik heb hierdoor wél minder focus gelegd op het verder ontwerpen en/of herontwerpen van de Chippr.dev website. Ik vind dit zelf geen heel groot probleem, aangezien ik wel veel heb geleerd over het optimaliseren van websites en performance in het algemeen. Voor mij is dit ook in grote lijnen waar de afgelopen sprint over ging.
