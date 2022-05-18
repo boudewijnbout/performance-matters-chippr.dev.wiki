@@ -2,6 +2,8 @@ Ik begon met de bouwfase door de GitHub repository vanuit school te forken en ee
 
 Vervolgens ben ik begonnen met het daadwerkelijk optimaliseren van de applicatie. Hiervoor ben ik bezig gegaan met de afbeeldingen die wij hadden gebruikt op de website van Chippr.dev. Ik heb deze afbeeldingen in nieuwe formaten aangeboden binnen de browser, omdat deze nieuwe formaten de afbeeldingen in kb's vele malen kleiner maken. Ik begon met het maken van een `picture` element in HTML. Hier heb ik vervolgens verschillende `sources` aan verbonden, afhankelijk van welk schermformaat en afhankelijk van of de browser `afiv`, `webp` of `jpg` ondersteund. Dit gaf een betere performance op het gebied van afbeeldingen, meer hierover is te lezen in het: [Optimalisatie Rapport]().
 
+Na het optimaliseren van de afbeeldingen ben ik verder gegaan met het optimaliseren van de CSS, maar dit heb ik deze keer gedaan op de client. Ik heb namelijk gebruik gemaakt van CriticalCSS. Hiervoor heb ik eerst de CSS van het `Above the fold` gedeelte van mijn pagina gegenereerd. Dit heb ik gedaan door gebruik te maken van de NodeJS package, genaamd `critical`. Vervolgens heb ik voor de CriticalCSS een apart bestand aangemaakt en heb ik dit bestand op een bepaalde wijze ingeladen, zodat deze synchroon loopt met de DOM van de HTML.
+
 
 ## Code conventies
 
