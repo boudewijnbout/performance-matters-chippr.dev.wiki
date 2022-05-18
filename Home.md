@@ -7,6 +7,7 @@
 * [🔧 Bouwen](https://github.com/boudewijnbout/performance-matters-chippr.dev/wiki/%F0%9F%94%A7-Bouwen)
 * [📤 Integreren](https://github.com/boudewijnbout/the-web-is-for-everyone-chippr.dev/wiki/%F0%9F%93%A4--Integreren)
 * [🔬 Testen](https://github.com/boudewijnbout/the-web-is-for-everyone-chippr.dev/wiki/%F0%9F%94%AC-Testen)
+* [🚀 Optimalisatie Rapport]()
 
 🗺 Vind je weg door onze applicatie
 
