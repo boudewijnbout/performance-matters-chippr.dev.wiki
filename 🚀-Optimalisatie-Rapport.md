@@ -81,7 +81,7 @@ In bovenstaande foto is te zien hoeveel bestanden er in totaal worden ingeladen 
 
 ### 🏞 Afbeeldingen
 
-Afbeeldingen waarin in de Chippr.dev een grote last in het laden van de pagina, vooral bij langzamere verbindingen was dit te merken. Dit kwam voornamelijk, omdat foto's allemaal png's over jpg's waren en een onnodig grote resolutie hadden. Ik heb dit opgelost door het volgende patroon in mijn HTML te gebruiken:
+Afbeeldingen waarin in de Chippr.dev een grote last in het laden van de pagina, vooral bij langzamere verbindingen was dit te merken. Dit kwam voornamelijk, omdat foto's allemaal png's over jpg's waren en een onnodig grote resolutie hadden. Ik heb dit opgelost door onderstaand patroon in mijn HTML te gebruiken. Deze code kijkt naar welk formaat de browser heeft en levert daar de beste afbeelding bij. Dat is standaard `avif`, als deze niet word ondersteund word `webp` gebruikt en als laatste kan nog `jpg` worden gebruikt. Dit zorgt ervoor dat iedere gebruiker een goede afbeelding te zien krijgt die in `kb` een stuk kleiner is dan de oorspronkelijke afbeelding.
 
 ```html
 <picture>
@@ -125,5 +125,9 @@ Afbeeldingen waarin in de Chippr.dev een grote last in het laden van de pagina, 
   <img src="images/team-1.jpeg" alt="Photo" />
 </picture>
 ```
+
+### 💅🏼 Critical CSS
+
+
 
 
