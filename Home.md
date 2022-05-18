@@ -12,4 +12,4 @@
 🗺 Vind je weg door onze applicatie
 
 * [🖥 Code](https://github.com/boudewijnbout/performance-matters-chippr.dev)
-* [⚠️ Issues](https://github.com/boudewijnbout/performance-matters-chipper.dev/issues)
+* [⚠️ Issues](https://github.com/boudewijnbout/performance-matters-chippr.dev/issues)
