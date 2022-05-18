@@ -15,7 +15,7 @@ Ik ben begonnen met het optimaliseren van de server-side van de Chippr.dev websi
 In bovenstaande foto is te zien hoeveel bestanden er in totaal worden ingeladen bij het laden van de pagina. Ook word er getoond hoe groot elk van deze bestanden zijn in `kb`. Het was mij in bovenstaande foto nog niet bekend dat `jpg` geen perfect foto formaat voor op het web is.
 
 - Grootte bestanden in totaal: `627kb`.
-- Afgerond in: `201ms`.
+- Afgerond in: `172ms`.
 
 <hr>
 
@@ -57,8 +57,8 @@ Ik heb voor de compressie van mijn project gebruik gemaakt van de express compre
 
 Zoals op bovenstaande foto te zien is, hebben de door mij genomen stappen enorm geholpen in het optimalizeren van de website. Het aantal resources is zelfs  2 keer zo klein geworden.
 
-- Grootte bestanden in totaal: `246kb`.
-- Afgerond in: `147ms`.
+- Grootte bestanden in totaal: `342kb`.
+- Afgerond in: `363ms`.
 
 
 # 👨‍👩‍👦 Clientside Performance Optimalisatie
@@ -72,8 +72,8 @@ Nadat ik de serverside van de applicatie had geoptimaliseerd ben ik begonnen met
 <img width="800" src="https://github.com/boudewijnbout/performance-matters-serverside-optimization/blob/main/public/images/Schermafbeelding%202022-05-04%20om%2013.28.31.png" />
 
 In bovenstaande foto is te zien hoeveel bestanden er in totaal worden ingeladen bij het laden van de pagina, en hoe groot deze zijn qua bytes.
-- Grootte in totaal: `246kb`
-- Afgerond in: `147ms`
+- Grootte in totaal: `342kb`
+- Afgerond in: `363ms`
 
 <hr>
 
@@ -127,6 +127,22 @@ Afbeeldingen waarin in de Chippr.dev een grote last in het laden van de pagina, 
 ```
 
 ### 💅🏼 Critical CSS
+
+Nadat ik klaar was met het optimaliseren van de afbeeldingen van de Chippr.dev website ben ik aan de slag gegaan met het toepassen van een methode die heet: `CriticalCSS`. Om dit toe te passen heb ik een node script geschreven die automatisch de CriticalCSS uit andere CSS bestanden haalt en dan zelf in een CSS bestand schrijft. Vervolgens heb ik zelf een CSS bestand aangemaakt waarin alleen de CriticalCSS geplaatst was. Dit CSS bestand liet ik dan via HTML inladen, asynchroon met de HTML DOM structuur. Dit zorgt ervoor dat in het geval van de website van Chippr.dev de CSS van de banner sectie altijd snel word geladen, zodat de gebruiker altijd al iets te zien heeft op zijn/haar scherm.
+
+Hieronder staat de code die ervoor zorg dat het `Critical.css` bestand asynchroon word geladen met de HTML DOM structuur:
+
+```html
+ <link rel="preload" href="css/critical.min.css" as="style">
+ <link rel="stylesheet" href="css/critical.min.css" media="print" onload="this.media='all'">
+```
+ 
+# 🏎 Optimalisatie Eindresultaat
+
+Na het toepassen van alle optimalisaties, zijn onderstaande gegevens de meest up-to-date testen die ik op de Chippr.dev website heb uitgevoerd. Het is hierbij belangrijk om te zeggen dat de testomgeving waarin ik test `local` is, wat betekend dat het op mijn eigen machine word uitgevoerd. Het is daarnaast ook interessant om te noemen dat veel van mijn tests op mijn thuisnetwerk zijn uitgevoerd, maar mijn thuisnetwerk is niet heel sterk in vergelijking met die van school. Dit zorgt voor verschillende test resultaten en verklaart ook waarom de gegeven score's soms ietwat laag lijken.
+
+
+
 
 
 
