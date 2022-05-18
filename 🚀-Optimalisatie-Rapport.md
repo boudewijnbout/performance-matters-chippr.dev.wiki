@@ -25,7 +25,7 @@ In bovenstaande foto is te zien hoeveel bestanden er in totaal worden ingeladen 
 
 In bovenstaande foto is een lighthouse check te zien van de overzichtspagina. Over het algemeen is dit een goed resultaat, alleen zijn er nog een aantal verbeteringen te halen op het gebied van afbeeldingen. Deze verbeteringen zijn toegepast en staan hieronder gedocumenteerd: 
 
-- [Eindresultaat]()
+- [Eindresultaat](https://github.com/boudewijnbout/performance-matters-chippr.dev/wiki/%F0%9F%9A%80-Optimalisatie-Rapport#-optimalisatie-eindresultaat)
 
 ## 🤘🏼 Server Side Optimalisaties
 
