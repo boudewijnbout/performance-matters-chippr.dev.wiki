@@ -142,8 +142,19 @@ Hieronder staat de code die ervoor zorg dat het `Critical.css` bestand asynchroo
 Na het toepassen van alle optimalisaties, zijn onderstaande gegevens de meest up-to-date testen die ik op de Chippr.dev website heb uitgevoerd. Het is hierbij belangrijk om te zeggen dat de testomgeving waarin ik test `local` is, wat betekend dat het op mijn eigen machine word uitgevoerd. Het is daarnaast ook interessant om te noemen dat veel van mijn tests op mijn thuisnetwerk zijn uitgevoerd, maar mijn thuisnetwerk is niet heel sterk in vergelijking met die van school. Dit zorgt voor verschillende test resultaten en verklaart ook waarom de gegeven score's soms ietwat laag lijken.
 
 
+<img width="800" src="https://github.com/boudewijnbout/performance-matters-chippr.dev/blob/main/assets/Schermafbeelding%202022-05-18%20om%2018.54.16.png" />
 
+In bovenstaande foto is te zien hoeveel bestanden er in totaal worden ingeladen bij het laden van de pagina, en hoe groot deze zijn qua bytes. Deze foto genomen na de clientside en serverside optimalisaties.
 
+- Grootte bestanden in totaal: `399kb`.
+- Afgerond in: `190ms`.
 
+<hr>
+
+### 🗼 Lighthouse check
+
+<img width="800" src="https://github.com/boudewijnbout/performance-matters-chippr.dev/blob/main/assets/Schermafbeelding%202022-05-18%20om%2018.53.49.png" />
+
+In bovenstaande foto is de lighthouse check te zien die ik heb gedaan, nadat ik beide clientside en serverside optimalisaties had afgerond. Bij zo goed als alle punten is een duidelijke verbetering te zien in performance.
 
 
